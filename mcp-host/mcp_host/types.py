@@ -35,6 +35,7 @@ class Tool:
     title: Optional[str] = None
     annotations: Optional[Dict[str, Any]] = None
     outputSchema: Optional[Dict[str, Any]] = None
+    execution: Optional[Dict[str, Any]] = None  # Added to support newer MCP protocol versions
     
     def validate_params(self, params: Dict[str, Any]) -> bool:
         """Validate parameters against the input schema."""

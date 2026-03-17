@@ -30,6 +30,7 @@ setup(
     install_requires=[
         "mlx-lm>=0.18.0",
         "rich>=13.0.0",
+        "mcp-host>=0.1.0",
     ],
     entry_points={
         "console_scripts": [
